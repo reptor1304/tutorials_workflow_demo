@@ -1,0 +1,4 @@
+{
+  "tests.py::test_homepage_access": true,
+  "tests.py": true
+}
