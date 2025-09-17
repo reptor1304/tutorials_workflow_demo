@@ -1,0 +1,41 @@
+.pytest_cache
+.vscode
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+ENV/
+env/
+.env
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+media/
+staticfiles/
+
+# Pytest
+.pytest_cache/
+coverage.xml
+*.cover
+.hypothesis/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+
+# Packaging
+build/
+dist/
+*.egg-info/
